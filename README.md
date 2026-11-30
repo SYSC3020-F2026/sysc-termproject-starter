@@ -28,7 +28,7 @@ in **each assignment handout** on Brightspace.
 ./gradlew test jacocoTestReport   # also writes the coverage report
 ```
 
-On Windows, use `gradlew.bat` instead of `./gradlew`.
+On Windows, use `.\gradlew.bat` instead of `./gradlew`.
 `./gradlew build` also runs Checkstyle, PMD and SpotBugs; use it only when an
 assignment asks for static analysis.
 
