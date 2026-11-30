@@ -16,9 +16,10 @@ on Brightspace for full details.
 
 ## How to use it
 
-**Clone this repository or download it as a ZIP**, and put the code in your
-**team's own GitHub repository**; you work and commit there. What to submit,
-and where, is given in **each assignment handout** on Brightspace.
+**Clone this repository** (do not fork it, and do not download the ZIP: you
+need the Git history), and push the code to your **team's own private GitHub
+repository**; you work and commit there. What to submit, and where, is given
+in **each assignment handout** on Brightspace.
 
 ## Building the game
 
