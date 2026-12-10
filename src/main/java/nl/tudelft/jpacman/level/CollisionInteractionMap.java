@@ -127,7 +127,7 @@ public class CollisionInteractionMap implements CollisionMap {
         }
 
         CollisionHandler<C1, C2> collisionHandler = (CollisionHandler<C1, C2>) map.get(collideeKey);
-        if (collisionHandler == null) {
+        if (collisionHandler != null) {
             return;
         }
 
