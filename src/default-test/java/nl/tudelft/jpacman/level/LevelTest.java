@@ -95,8 +95,9 @@ class LevelTest {
      * Validates the state of the level when it is started then stopped.
      */
     @Test
-    void startStop() {
+    void stopActiveLevel() {
         level.start();
+        assertThat(level.isInProgress()).isTrue();
         level.stop();
         assertThat(level.isInProgress()).isFalse();
     }
