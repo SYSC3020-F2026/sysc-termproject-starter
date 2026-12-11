@@ -215,7 +215,7 @@ public class Level {
      */
     public void stop() {
         synchronized (startStopLock) {
-            if (!isInProgress()) {
+            if (isInProgress()) {
                 return;
             }
             stopNPCs();
